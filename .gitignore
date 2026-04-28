@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Compiled output (Optional: comment this out if you prefer to commit the compiled JS for Figma to read directly from the repo)
+dist/
+build/
+
+# IDE files
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

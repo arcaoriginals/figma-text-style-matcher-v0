@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "lib": ["es2015"],
+    "module": "es2015",
+    "moduleResolution": "node10",
+    "strict": true,
+    "types": [
+      "@figma/plugin-typings"
+    ],
+    "ignoreDeprecations": "6.0"
+  }
+}
